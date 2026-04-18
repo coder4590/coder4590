@@ -27,14 +27,6 @@ I am a passionate AI Engineer and Data Scientist dedicated to solving complex re
 | **LinkedIn** | [Connect on LinkedIn](https://www.linkedin.com/in/farhan-iqbal-30a4a9404) |
 | **Kaggle** | [View My Competitions & Notebooks](https://www.kaggle.com/farhaniq) |
 
----
-
-### 📈 GitHub Stats
-
-![Farhan's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME_HERE&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME_HERE&layout=compact&theme=radical)
-
----
 
 ### 🤝 Let's Connect!
 If you're interested in collaborating on AI/ML projects or just want to talk about the latest trends in technology, feel free to reach out!
